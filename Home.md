@@ -65,12 +65,12 @@ I tot aixo embolcallat en un _try cath_ per si algún proces d'escritura dels lo
 
  - **Info**
 
-![]()
+![](https://github.com/mariocasanova/M5UF1_P2/blob/master/info.png)
 
  - **Warning**
 
-![]()
+![](https://github.com/mariocasanova/M5UF1_P2/blob/master/warning.png)
 
  - **Error**
 
-![]()
+![](https://github.com/mariocasanova/M5UF1_P2/blob/master/error.png)
