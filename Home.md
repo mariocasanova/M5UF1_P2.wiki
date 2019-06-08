@@ -33,9 +33,21 @@ _C:\Users\Mario\Documents\NetBeansProjects\M5UF1_P2_mcasanova\target\M5UF1_P2_mc
 #  **2 INCLOURE JAR'S A LA MEVA APLICACIÓ**
 
 **1.** Descarrega't el JAR DAWUtils.jar, l'API d'aquest JAR i l'exemple ProvaUtils.java.
+
 **2.** Crea el teu propi package i actualitza el fitxer ProvaUtils.java de forma que estigui
 dins d'aquest.
 
+Primer dde tot un cop descarregats els arxius, afegirem un JAR _DAWUtils.jar_ al nostre projecte.
+
+![](https://github.com/mariocasanova/M5UF1_P2/blob/master/addjar.png)
+
+![](https://github.com/mariocasanova/M5UF1_P2/blob/master/jaragregat.png)
+
+Executarem la nostra aplicació
+
+![](![](https://github.com/mariocasanova/M5UF1_P2/blob/master/log.png)
+
+![](![](https://github.com/mariocasanova/M5UF1_P2/blob/master/executelog.png)
 
 **3.** Intenta executar ProvaUtils. Cal fer-ho de tres formes diferents:
 
