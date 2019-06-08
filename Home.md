@@ -17,9 +17,9 @@ dins d'aquest.
 
 **3.** Intenta executar ProvaUtils. Cal fer-ho de tres formes diferents:
 
-  - 1. Fes ús de l'opció -classpath
-  - 2. Posa el JAR en el teu CLASSPATH
-  - 3. Inclou el JAR dins el teu MANIFEST.MF
-  - 4. Quina de les tres opcions anteriors trobes millor?
-  - 5. Detalla tot comentant el codi que fa en general el programa i en concret cada línia, el
+  - Fes ús de l'opció -classpath
+  - Posa el JAR en el teu CLASSPATH
+  - Inclou el JAR dins el teu MANIFEST.MF
+  - Quina de les tres opcions anteriors trobes millor?
+  - Detalla tot comentant el codi que fa en general el programa i en concret cada línia, el
        programa ProvaUtils.java1
