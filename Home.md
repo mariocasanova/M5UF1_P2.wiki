@@ -8,6 +8,28 @@ quines instruccions has fet anar per crear-lo.
 
 **2.** Executa el JAR, i mostra el seu resultat.
 
+Crearem un nou projecte amb una classe main, la qual mostrarà un missatge **Hola mon**
+
+![]()1
+
+Llimpiarem i executarem el projecte a la seguent opció:
+
+**Run - Clean And Build Project**
+
+![]()2
+
+Podrem observar el resultat d'estat correcte
+
+![]()3
+
+Buscarem la linea que ens dona l'arrel del jar crear automaticament
+
+![]()5
+
+_C:\Users\Mario\Documents\NetBeansProjects\M5UF1_P2_mcasanova\target\M5UF1_P2_mcasanova-1.0-SNAPSHOT.jar_
+
+![]()4
+
 #  **2 INCLOURE JAR'S A LA MEVA APLICACIÓ**
 
 **1.** Descarrega't el JAR DAWUtils.jar, l'API d'aquest JAR i l'exemple ProvaUtils.java.
