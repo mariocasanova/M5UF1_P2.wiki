@@ -10,25 +10,25 @@ quines instruccions has fet anar per crear-lo.
 
 Crearem un nou projecte amb una classe main, la qual mostrarà un missatge **Hola mon**
 
-![]()1
+![](https://github.com/mariocasanova/M5UF1_P2/blob/master/1.png)
 
 Llimpiarem i executarem el projecte a la seguent opció:
 
 **Run - Clean And Build Project**
 
-![]()2
+![](https://github.com/mariocasanova/M5UF1_P2/blob/master/2.png)
 
 Podrem observar el resultat d'estat correcte
 
-![]()3
+![](https://github.com/mariocasanova/M5UF1_P2/blob/master/3.png)
 
 Buscarem la linea que ens dona l'arrel del jar crear automaticament
 
-![]()5
+![](https://github.com/mariocasanova/M5UF1_P2/blob/master/5.png)
 
 _C:\Users\Mario\Documents\NetBeansProjects\M5UF1_P2_mcasanova\target\M5UF1_P2_mcasanova-1.0-SNAPSHOT.jar_
 
-![]()4
+![](https://github.com/mariocasanova/M5UF1_P2/blob/master/4.png)
 
 #  **2 INCLOURE JAR'S A LA MEVA APLICACIÓ**
 
