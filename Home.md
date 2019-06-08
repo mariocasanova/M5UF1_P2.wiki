@@ -58,3 +58,19 @@ Executarem la nostra aplicació
   - Detalla tot comentant el codi que fa en general el programa i en concret cada línia, el
        programa ProvaUtils.java1
 
+
+En aquesta classe podem veure com es realitza una instancia de la classe _Log_ , amb un arxiu amb l'extensió _.log_ dins seu. Apart dels missatges de testing imprimits anteriorment.
+Despres crea diferents logs amb diferents estats on treu un missatge diferent per cada estat.
+I tot aixo embolcallat en un _try cath_ per si algún proces d'escritura dels logs falla.
+
+ - **Info**
+
+![]()
+
+ - **Warning**
+
+![]()
+
+ - **Error**
+
+![]()
