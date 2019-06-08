@@ -45,9 +45,9 @@ Primer dde tot un cop descarregats els arxius, afegirem un JAR _DAWUtils.jar_ al
 
 Executarem la nostra aplicació
 
-![](![](https://github.com/mariocasanova/M5UF1_P2/blob/master/log.png)
+![](https://github.com/mariocasanova/M5UF1_P2/blob/master/log.png)
 
-![](![](https://github.com/mariocasanova/M5UF1_P2/blob/master/executelog.png)
+![](https://github.com/mariocasanova/M5UF1_P2/blob/master/executelog.png)
 
 **3.** Intenta executar ProvaUtils. Cal fer-ho de tres formes diferents:
 
@@ -57,3 +57,4 @@ Executarem la nostra aplicació
   - Quina de les tres opcions anteriors trobes millor?
   - Detalla tot comentant el codi que fa en general el programa i en concret cada línia, el
        programa ProvaUtils.java1
+
